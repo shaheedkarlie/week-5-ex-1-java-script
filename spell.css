@@ -1,0 +1,50 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: "Georgia", serif;
+    background: radial-gradient(circle at center, #2a1a40, #0e0717);
+    color: #f5e6ff;
+}
+
+h1 {
+    text-shadow: 0 0 8px #cfaaff;
+    margin-bottom: 20px;
+}
+
+#spellArea {
+    font-size: 26px;
+    margin: 20px 0;
+    padding: 10px 20px;
+    border: 2px solid #b47aff;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 15px #b47aff55;
+    min-height: 40px;
+}
+
+button {
+    margin: 5px;
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #b47aff;
+    color: #1a0f2d;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+button:hover {
+    background: #d2a8ff;
+    box-shadow: 0 0 10px #d2a8ff;
+    transform: scale(1.05);
+}
+
+#ingredientsList {
+    display: none;
+}
